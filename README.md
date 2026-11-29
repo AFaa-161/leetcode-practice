@@ -79,6 +79,7 @@ For every problem, I focus on:
 | [0016-3sum-closest](https://github.com/AFaa-161/leetcode-practice/tree/main/0016-3sum-closest/) | Medium |
 | [0018-4sum](https://github.com/AFaa-161/leetcode-practice/tree/main/0018-4sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/AFaa-161/leetcode-practice/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0027-remove-element](https://github.com/AFaa-161/leetcode-practice/tree/main/0027-remove-element/) | Easy |
 | [0036-valid-sudoku](https://github.com/AFaa-161/leetcode-practice/tree/main/0036-valid-sudoku/) | Medium |
 | [0039-combination-sum](https://github.com/AFaa-161/leetcode-practice/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/AFaa-161/leetcode-practice/tree/main/0040-combination-sum-ii/) | Medium |
@@ -182,6 +183,7 @@ For every problem, I focus on:
 | [0016-3sum-closest](https://github.com/AFaa-161/leetcode-practice/tree/main/0016-3sum-closest/) | Medium |
 | [0018-4sum](https://github.com/AFaa-161/leetcode-practice/tree/main/0018-4sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/AFaa-161/leetcode-practice/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0027-remove-element](https://github.com/AFaa-161/leetcode-practice/tree/main/0027-remove-element/) | Easy |
 | [0042-trapping-rain-water](https://github.com/AFaa-161/leetcode-practice/tree/main/0042-trapping-rain-water/) | Hard |
 | [0125-valid-palindrome](https://github.com/AFaa-161/leetcode-practice/tree/main/0125-valid-palindrome/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AFaa-161/leetcode-practice/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
