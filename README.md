@@ -95,6 +95,7 @@ For every problem, I focus on:
 | [0217-contains-duplicate](https://github.com/AFaa-161/leetcode-practice/tree/main/0217-contains-duplicate/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/AFaa-161/leetcode-practice/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0518-coin-change-ii](https://github.com/AFaa-161/leetcode-practice/tree/main/0518-coin-change-ii/) | Medium |
+| [0867-transpose-matrix](https://github.com/AFaa-161/leetcode-practice/tree/main/0867-transpose-matrix/) | Easy |
 | [0994-rotting-oranges](https://github.com/AFaa-161/leetcode-practice/tree/main/0994-rotting-oranges/) | Medium |
 | [1572-matrix-diagonal-sum](https://github.com/AFaa-161/leetcode-practice/tree/main/1572-matrix-diagonal-sum/) | Easy |
 ## Hash Table
@@ -222,6 +223,7 @@ For every problem, I focus on:
 | [0036-valid-sudoku](https://github.com/AFaa-161/leetcode-practice/tree/main/0036-valid-sudoku/) | Medium |
 | [0054-spiral-matrix](https://github.com/AFaa-161/leetcode-practice/tree/main/0054-spiral-matrix/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/AFaa-161/leetcode-practice/tree/main/0074-search-a-2d-matrix/) | Medium |
+| [0867-transpose-matrix](https://github.com/AFaa-161/leetcode-practice/tree/main/0867-transpose-matrix/) | Easy |
 | [0994-rotting-oranges](https://github.com/AFaa-161/leetcode-practice/tree/main/0994-rotting-oranges/) | Medium |
 | [1572-matrix-diagonal-sum](https://github.com/AFaa-161/leetcode-practice/tree/main/1572-matrix-diagonal-sum/) | Easy |
 ## Union-Find
@@ -288,4 +290,5 @@ For every problem, I focus on:
 | ------- | ------- |
 | [0043-multiply-strings](https://github.com/AFaa-161/leetcode-practice/tree/main/0043-multiply-strings/) | Medium |
 | [0054-spiral-matrix](https://github.com/AFaa-161/leetcode-practice/tree/main/0054-spiral-matrix/) | Medium |
+| [0867-transpose-matrix](https://github.com/AFaa-161/leetcode-practice/tree/main/0867-transpose-matrix/) | Easy |
 <!---LeetCode Topics End-->
