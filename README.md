@@ -88,6 +88,7 @@ For every problem, I focus on:
 | [0049-group-anagrams](https://github.com/AFaa-161/leetcode-practice/tree/main/0049-group-anagrams/) | Medium |
 | [0053-maximum-subarray](https://github.com/AFaa-161/leetcode-practice/tree/main/0053-maximum-subarray/) | Medium |
 | [0054-spiral-matrix](https://github.com/AFaa-161/leetcode-practice/tree/main/0054-spiral-matrix/) | Medium |
+| [0074-search-a-2d-matrix](https://github.com/AFaa-161/leetcode-practice/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AFaa-161/leetcode-practice/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0128-longest-consecutive-sequence](https://github.com/AFaa-161/leetcode-practice/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AFaa-161/leetcode-practice/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
@@ -220,6 +221,7 @@ For every problem, I focus on:
 | ------- | ------- |
 | [0036-valid-sudoku](https://github.com/AFaa-161/leetcode-practice/tree/main/0036-valid-sudoku/) | Medium |
 | [0054-spiral-matrix](https://github.com/AFaa-161/leetcode-practice/tree/main/0054-spiral-matrix/) | Medium |
+| [0074-search-a-2d-matrix](https://github.com/AFaa-161/leetcode-practice/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0994-rotting-oranges](https://github.com/AFaa-161/leetcode-practice/tree/main/0994-rotting-oranges/) | Medium |
 | [1572-matrix-diagonal-sum](https://github.com/AFaa-161/leetcode-practice/tree/main/1572-matrix-diagonal-sum/) | Easy |
 ## Union-Find
@@ -230,6 +232,7 @@ For every problem, I focus on:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/AFaa-161/leetcode-practice/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
+| [0074-search-a-2d-matrix](https://github.com/AFaa-161/leetcode-practice/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AFaa-161/leetcode-practice/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
