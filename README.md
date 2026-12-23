@@ -95,6 +95,7 @@ For every problem, I focus on:
 | [0347-top-k-frequent-elements](https://github.com/AFaa-161/leetcode-practice/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0518-coin-change-ii](https://github.com/AFaa-161/leetcode-practice/tree/main/0518-coin-change-ii/) | Medium |
 | [0994-rotting-oranges](https://github.com/AFaa-161/leetcode-practice/tree/main/0994-rotting-oranges/) | Medium |
+| [1572-matrix-diagonal-sum](https://github.com/AFaa-161/leetcode-practice/tree/main/1572-matrix-diagonal-sum/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -220,6 +221,7 @@ For every problem, I focus on:
 | [0036-valid-sudoku](https://github.com/AFaa-161/leetcode-practice/tree/main/0036-valid-sudoku/) | Medium |
 | [0054-spiral-matrix](https://github.com/AFaa-161/leetcode-practice/tree/main/0054-spiral-matrix/) | Medium |
 | [0994-rotting-oranges](https://github.com/AFaa-161/leetcode-practice/tree/main/0994-rotting-oranges/) | Medium |
+| [1572-matrix-diagonal-sum](https://github.com/AFaa-161/leetcode-practice/tree/main/1572-matrix-diagonal-sum/) | Easy |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
