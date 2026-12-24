@@ -116,6 +116,7 @@ For every problem, I focus on:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/AFaa-161/leetcode-practice/tree/main/0002-add-two-numbers/) | Medium |
+| [0092-reverse-linked-list-ii](https://github.com/AFaa-161/leetcode-practice/tree/main/0092-reverse-linked-list-ii/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
