@@ -97,6 +97,7 @@ For every problem, I focus on:
 | [0518-coin-change-ii](https://github.com/AFaa-161/leetcode-practice/tree/main/0518-coin-change-ii/) | Medium |
 | [0867-transpose-matrix](https://github.com/AFaa-161/leetcode-practice/tree/main/0867-transpose-matrix/) | Easy |
 | [0994-rotting-oranges](https://github.com/AFaa-161/leetcode-practice/tree/main/0994-rotting-oranges/) | Medium |
+| [1091-shortest-path-in-binary-matrix](https://github.com/AFaa-161/leetcode-practice/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1572-matrix-diagonal-sum](https://github.com/AFaa-161/leetcode-practice/tree/main/1572-matrix-diagonal-sum/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -238,6 +239,7 @@ For every problem, I focus on:
 | [0074-search-a-2d-matrix](https://github.com/AFaa-161/leetcode-practice/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0867-transpose-matrix](https://github.com/AFaa-161/leetcode-practice/tree/main/0867-transpose-matrix/) | Easy |
 | [0994-rotting-oranges](https://github.com/AFaa-161/leetcode-practice/tree/main/0994-rotting-oranges/) | Medium |
+| [1091-shortest-path-in-binary-matrix](https://github.com/AFaa-161/leetcode-practice/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1572-matrix-diagonal-sum](https://github.com/AFaa-161/leetcode-practice/tree/main/1572-matrix-diagonal-sum/) | Easy |
 ## Union-Find
 | Problem Name | Difficulty |
@@ -271,6 +273,7 @@ For every problem, I focus on:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0994-rotting-oranges](https://github.com/AFaa-161/leetcode-practice/tree/main/0994-rotting-oranges/) | Medium |
+| [1091-shortest-path-in-binary-matrix](https://github.com/AFaa-161/leetcode-practice/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/AFaa-161/leetcode-practice/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
