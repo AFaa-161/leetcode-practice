@@ -96,6 +96,7 @@ For every problem, I focus on:
 | [0217-contains-duplicate](https://github.com/AFaa-161/leetcode-practice/tree/main/0217-contains-duplicate/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/AFaa-161/leetcode-practice/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0518-coin-change-ii](https://github.com/AFaa-161/leetcode-practice/tree/main/0518-coin-change-ii/) | Medium |
+| [0525-contiguous-array](https://github.com/AFaa-161/leetcode-practice/tree/main/0525-contiguous-array/) | Medium |
 | [0867-transpose-matrix](https://github.com/AFaa-161/leetcode-practice/tree/main/0867-transpose-matrix/) | Easy |
 | [0994-rotting-oranges](https://github.com/AFaa-161/leetcode-practice/tree/main/0994-rotting-oranges/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/AFaa-161/leetcode-practice/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
@@ -114,6 +115,7 @@ For every problem, I focus on:
 | [0217-contains-duplicate](https://github.com/AFaa-161/leetcode-practice/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/AFaa-161/leetcode-practice/tree/main/0242-valid-anagram/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/AFaa-161/leetcode-practice/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0525-contiguous-array](https://github.com/AFaa-161/leetcode-practice/tree/main/0525-contiguous-array/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -323,4 +325,8 @@ For every problem, I focus on:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0069-sqrtx](https://github.com/AFaa-161/leetcode-practice/tree/main/0069-sqrtx/) | Easy |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0525-contiguous-array](https://github.com/AFaa-161/leetcode-practice/tree/main/0525-contiguous-array/) | Medium |
 <!---LeetCode Topics End-->
