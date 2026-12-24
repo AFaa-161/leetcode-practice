@@ -125,6 +125,7 @@ For every problem, I focus on:
 | [0012-integer-to-roman](https://github.com/AFaa-161/leetcode-practice/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/AFaa-161/leetcode-practice/tree/main/0013-roman-to-integer/) | Easy |
 | [0043-multiply-strings](https://github.com/AFaa-161/leetcode-practice/tree/main/0043-multiply-strings/) | Medium |
+| [0069-sqrtx](https://github.com/AFaa-161/leetcode-practice/tree/main/0069-sqrtx/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -245,6 +246,7 @@ For every problem, I focus on:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/AFaa-161/leetcode-practice/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
+| [0069-sqrtx](https://github.com/AFaa-161/leetcode-practice/tree/main/0069-sqrtx/) | Easy |
 | [0074-search-a-2d-matrix](https://github.com/AFaa-161/leetcode-practice/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AFaa-161/leetcode-practice/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 ## Greedy
@@ -310,4 +312,8 @@ For every problem, I focus on:
 | [0054-spiral-matrix](https://github.com/AFaa-161/leetcode-practice/tree/main/0054-spiral-matrix/) | Medium |
 | [0657-robot-return-to-origin](https://github.com/AFaa-161/leetcode-practice/tree/main/0657-robot-return-to-origin/) | Easy |
 | [0867-transpose-matrix](https://github.com/AFaa-161/leetcode-practice/tree/main/0867-transpose-matrix/) | Easy |
+## Newton's Method
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0069-sqrtx](https://github.com/AFaa-161/leetcode-practice/tree/main/0069-sqrtx/) | Easy |
 <!---LeetCode Topics End-->
