@@ -92,6 +92,7 @@ For every problem, I focus on:
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AFaa-161/leetcode-practice/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0128-longest-consecutive-sequence](https://github.com/AFaa-161/leetcode-practice/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AFaa-161/leetcode-practice/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0189-rotate-array](https://github.com/AFaa-161/leetcode-practice/tree/main/0189-rotate-array/) | Medium |
 | [0217-contains-duplicate](https://github.com/AFaa-161/leetcode-practice/tree/main/0217-contains-duplicate/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/AFaa-161/leetcode-practice/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0518-coin-change-ii](https://github.com/AFaa-161/leetcode-practice/tree/main/0518-coin-change-ii/) | Medium |
@@ -128,6 +129,7 @@ For every problem, I focus on:
 | [0013-roman-to-integer](https://github.com/AFaa-161/leetcode-practice/tree/main/0013-roman-to-integer/) | Easy |
 | [0043-multiply-strings](https://github.com/AFaa-161/leetcode-practice/tree/main/0043-multiply-strings/) | Medium |
 | [0069-sqrtx](https://github.com/AFaa-161/leetcode-practice/tree/main/0069-sqrtx/) | Easy |
+| [0189-rotate-array](https://github.com/AFaa-161/leetcode-practice/tree/main/0189-rotate-array/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -204,6 +206,7 @@ For every problem, I focus on:
 | [0042-trapping-rain-water](https://github.com/AFaa-161/leetcode-practice/tree/main/0042-trapping-rain-water/) | Hard |
 | [0125-valid-palindrome](https://github.com/AFaa-161/leetcode-practice/tree/main/0125-valid-palindrome/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AFaa-161/leetcode-practice/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0189-rotate-array](https://github.com/AFaa-161/leetcode-practice/tree/main/0189-rotate-array/) | Medium |
 | [0680-valid-palindrome-ii](https://github.com/AFaa-161/leetcode-practice/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/AFaa-161/leetcode-practice/tree/main/3302-find-the-lexicographically-smallest-valid-sequence/) | Medium |
 ## Dynamic Programming
