@@ -116,6 +116,7 @@ For every problem, I focus on:
 | [0242-valid-anagram](https://github.com/AFaa-161/leetcode-practice/tree/main/0242-valid-anagram/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/AFaa-161/leetcode-practice/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0525-contiguous-array](https://github.com/AFaa-161/leetcode-practice/tree/main/0525-contiguous-array/) | Medium |
+| [3120-count-the-number-of-special-characters-i](https://github.com/AFaa-161/leetcode-practice/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -161,6 +162,7 @@ For every problem, I focus on:
 | [0680-valid-palindrome-ii](https://github.com/AFaa-161/leetcode-practice/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [0709-to-lower-case](https://github.com/AFaa-161/leetcode-practice/tree/main/0709-to-lower-case/) | Easy |
 | [1163-last-substring-in-lexicographical-order](https://github.com/AFaa-161/leetcode-practice/tree/main/1163-last-substring-in-lexicographical-order/) | Hard |
+| [3120-count-the-number-of-special-characters-i](https://github.com/AFaa-161/leetcode-practice/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/AFaa-161/leetcode-practice/tree/main/3302-find-the-lexicographically-smallest-valid-sequence/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
